@@ -1,28 +1,45 @@
 # Paradise Nursery
 
-Paradise Nursery is an online plant shopping application built using React and Redux Toolkit.
-
-## Project Overview
-
-The application allows users to explore a collection of houseplants, view product details, add plants to their shopping cart, adjust quantities, and calculate the total cost of their purchases.
+Paradise Nursery is a responsive plant-shopping application built with React and Redux Toolkit. Browse a curated collection of indoor plants, add items to a cart, and manage quantities before checkout.
 
 ## Features
 
-- Browse houseplants across multiple categories.
-- View plant names, images, and prices.
-- Add products to the shopping cart.
-- Increase or decrease product quantities.
-- Remove products from the cart.
-- View dynamically updated cart totals.
+- Welcoming landing page with company information and plant-themed imagery.
+- Eighteen houseplants organized into three categories.
+- Product cards with descriptions, prices, images, and duplicate-safe Add to Cart controls.
+- Client-side Home, Plants, and Cart navigation with React Router.
+- Redux Toolkit cart state with add, remove, and quantity update actions.
+- Live cart count, per-item subtotals, total item count, and order total.
+- Responsive layout and accessible control labels.
+- Checkout placeholder and Continue Shopping links.
 
-## Technologies Used
+## Technologies
 
-- React
-- JavaScript
-- CSS
-- Redux Toolkit
+- React 18
+- Vite
 - React Router
+- Redux Toolkit and React Redux
+- CSS
 
-## Project Name
+## Run locally
 
-Paradise Nursery – Online Plant Shopping Application
+1. Install Node.js (18 or newer recommended).
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open the local URL printed by Vite (normally http://localhost:5173).
+
+Create a production build with `npm run build`, or preview it with `npm run preview`.
+
+## Notes
+
+Product and hero images are loaded from Unsplash URLs, so image loading requires an internet connection. The cart is held in Redux memory and resets when the page is reloaded.
